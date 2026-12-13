@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>第七产房 · THE SEVENTH WARD</title>
+<link rel="stylesheet" href="/aidiqichanfang/style.css?v=12">
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="game"></canvas>
+  <canvas id="fx"></canvas>
+  <canvas id="blood"></canvas>
+
+  <div id="vignette"></div>
+  <div id="scanlines"></div>
+  <div id="flash"></div>
+
+  <div id="hud">
+    <div id="hudLevel" class="hud-level"></div>
+    <div class="hud-line">
+      <span class="hud-label">祭 品</span>
+      <span id="relicCount">0</span><span class="hud-dim"> / </span><span id="relicNeed">6</span>
+    </div>
+    <div class="hud-line fear">
+      <span class="hud-label">恐 惧</span>
+      <div class="bar"><i id="fearBar"></i></div>
+    </div>
+    <div class="hud-line gaze-line">
+      <span class="hud-label">凝 视</span>
+      <div class="bar"><i id="gazeBar"></i></div>
+    </div>
+    <div id="deathNote" class="hud-note"></div>
+  </div>
+
+  <div id="subtitle"></div>
+
+  <div id="chapter"></div>
+  <div id="metaStack"></div>
+  <div id="blink"></div>
+  <div id="fakeWin"></div>
+
+  <div id="titleScreen">
+    <div class="title-inner">
+      <div class="ward">W A R D &nbsp; 0 7 &nbsp;·&nbsp; B U I L D &nbsp; 1 2</div>
+      <h1 class="glitch" data-text="第七产房">第七产房</h1>
+      <div class="sub">T H E &nbsp; S E V E N T H &nbsp; W A R D</div>
+      <p id="visitLine" class="visit"></p>
+      <p class="warn">戴 上 耳 机 · 关 灯 · 不 要 回 头</p>
+      <button id="startBtn" type="button"><span>进 入 产 房</span></button>
+      <p class="keys">WASD / 方向键 移动 &nbsp;·&nbsp; 鼠标 转灯 &nbsp;·&nbsp; Shift 奔跑（会发出声音） &nbsp;·&nbsp; M 静音</p>
+      <p><button id="clearSave" type="button" class="linkbtn">清除存档</button></p>
+    </div>
+  </div>
+
+  <div id="intro"></div>
+  <div id="endScreen"></div>
+</div>
+
+<script src="levels.js?v=12"></script>
+<script src="audio.js?v=12"></script>
+<script src="game.js?v=12"></script>
+</body>
+</html>
